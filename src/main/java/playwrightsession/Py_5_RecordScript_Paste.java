@@ -7,7 +7,7 @@ import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 import com.microsoft.playwright.options.AriaRole;
 
-public class RecordScript_Paste {
+public class Py_5_RecordScript_Paste {
 
 	public static void main(String[] args) {
 		

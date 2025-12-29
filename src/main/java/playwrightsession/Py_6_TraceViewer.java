@@ -5,7 +5,7 @@ import com.microsoft.playwright.*;
 import com.microsoft.playwright.options.*;
 
 
-public class TraceViewer {
+public class Py_6_TraceViewer {
   public static void main(String[] args) {
     try (Playwright playwright = Playwright.create()) {
       Browser browser = playwright.chromium().launch(new BrowserType.LaunchOptions()

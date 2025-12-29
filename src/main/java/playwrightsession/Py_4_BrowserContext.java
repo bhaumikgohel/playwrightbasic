@@ -7,19 +7,31 @@ import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 
-public class BrowserContext {
+public class Py_4_BrowserContext {
 
 	public static void main(String[] args) {
 		
 		Playwright playwright = Playwright.create();
+		
+		//Define the LaunchOptions 
 		LaunchOptions lp = new LaunchOptions();
+
+		//set the channel name to browser name
 		lp.setChannel("chrome");
+		
+		//set the headless
 		lp.setHeadless(false);
 		
+		//pass the launchoption ref veriable to the launch method
 		Browser browser = playwright.chromium().launch(lp);
-		
+
+		//set the browsercontent for new context window open
 		com.microsoft.playwright.BrowserContext brt1 = browser.newContext();
+		
+		//Open new page using page interface
 		Page p1 = brt1.newPage();
+
+		//navigate to specific website
 		p1.navigate("https://www.microsoft.com");
 		System.out.println(p1.title());
 		System.out.println(p1.url());

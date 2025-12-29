@@ -6,7 +6,7 @@ import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 
-public class Locators {
+public class Py_7_Locators {
 
 	public static void main(String[] args) {
 		

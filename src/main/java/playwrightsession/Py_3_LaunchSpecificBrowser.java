@@ -5,7 +5,7 @@ import com.microsoft.playwright.BrowserType.LaunchOptions;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 
-public class LaunchSpecificBrowser {
+public class Py_3_LaunchSpecificBrowser {
 
 	public static void main(String[] args) {
 		
@@ -18,6 +18,7 @@ public class LaunchSpecificBrowser {
 		Browser browser = playwright.chromium().launch(lp);
 		//pass the lp ref in launch
 		//Now it will run the chrome browser
+		//Can be "msedge", "chrome-beta", "msedge-beta", "msedge-dev",etc
 		
 		
 		Page page = browser.newPage();

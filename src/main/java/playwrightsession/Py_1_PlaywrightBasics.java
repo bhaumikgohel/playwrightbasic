@@ -5,7 +5,7 @@ import com.microsoft.playwright.BrowserType;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 
-public class PlaywrightBasics {
+public class Py_1_PlaywrightBasics {
 
 	public static void main(String[] args) {
 		
@@ -23,7 +23,7 @@ public class PlaywrightBasics {
 		
 		Page page = browser.newPage();
 		//create new page
-		//newPage() return the Page so store in page reference
+		//newPage() return the Page Interface so store in page reference
 		
 		page.navigate("https://www.google.com");
 		//open the specific url
